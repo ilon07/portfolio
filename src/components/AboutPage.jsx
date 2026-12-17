@@ -20,10 +20,24 @@ const credentials = [
   { title: 'Kaspersky CTF 2026 | Asia/Oceana Team Placement: 105/635', desc: 'Participated in the Kaspersky CTF 2026 cybersecurity competition.', issuer: 'Kaspersky', icon: 'fas fa-shield-halved', url: '/assets/kasperskyctf.png' },
   { title: 'Pointer Overflow CTF 2026 | Top 4/68 in Academics, Top 9/1253 Overall', desc: 'Achieved Top 4 out of 68 academic teams in the Pointer Overflow CTF 2026 competition.', issuer: 'University of Wisconsin - Stevens Point', icon: 'fas fa-trophy', url: '/assets/pointer_overflow_ctf_2026.pdf' },
   { title: 'UMAK 15th IT Skills Olympics 2026 | Top 4 Overall, Top 2 Batch 2 Cybersecurity Category', desc: 'Competed in the Cybersecurity Category at the University of Makati 15th IT Skills Olympics, placing Top 4 Overall and Top 2 in Batch 2 representing Pamantasan ng Lungsod ng Valenzuela.', issuer: 'University of Makati', icon: 'fas fa-trophy', url: '/assets/umak_15th_cybersec_cert_2026.pdf' },
-  { title: 'OPSWAT: Introduction to Critical Infrastructure Protection (ICIP)', desc: 'Credential verifying foundational understanding of critical infrastructure protection, threat vectors, and cybersecurity defense.', issuer: 'OPSWAT Academy', icon: 'fas fa-certificate', url: '/assets/opswat_icip_cert.png', previewImage: '/assets/opswat_icip_cert.png' }
+  { title: 'OPSWAT: Introduction to Critical Infrastructure Protection (ICIP)', desc: 'Credential verifying foundational understanding of critical infrastructure protection, threat vectors, and cybersecurity defense.', issuer: 'OPSWAT Academy', icon: 'fas fa-certificate', url: '/assets/opswat_icip_cert.png', previewImage: '/assets/opswat_icip_cert.png' },
+  { title: 'The Linux Foundation: Introduction to Linux (LFS101)', desc: 'Completed The Linux Foundation LFS101 course covering Linux fundamentals, system administration, and command-line operations.', issuer: 'The Linux Foundation', icon: 'fas fa-certificate', url: 'https://www.credly.com/badges/ee3854e9-1d05-4ca3-b69e-922f1baa0316/public_url', previewImage: 'https://images.credly.com/images/97a95d07-04c3-4afb-952a-6bcf46ddb87e/linkedin_thumb_blob' },
+  { title: 'Appkademiya: Certified Cybersecurity Professional (CCP)', desc: 'Completed the Certified Cybersecurity Professional (CCP) certification module.', issuer: 'Appkademiya', icon: 'fas fa-certificate', url: 'https://appkademiya.online/verify/CERT-CCP-CYBERSECURITY-PROFESSIONAL-20261217-4595F2B18159' },
+  { title: 'Raijin CTF 2026 | Rank #14th (Over 115 Teams)', desc: 'Achieved Rank #14th out of over 115 teams with 11,650 points and 63 solves as part of team 0ddyss3us.', issuer: 'Raijin CTF Team', icon: 'fas fa-shield-halved', url: '#certifications' }
 ];
 
 const badgeCategories = [
+  {
+    category: 'The Linux Foundation',
+    items: [
+      {
+        id: 'linux-foundation-lfs101',
+        name: 'LFS101: Introduction to Linux',
+        image: 'https://images.credly.com/images/97a95d07-04c3-4afb-952a-6bcf46ddb87e/linkedin_thumb_blob',
+        certUrl: 'https://www.credly.com/badges/ee3854e9-1d05-4ca3-b69e-922f1baa0316/public_url',
+      },
+    ],
+  },
   {
     category: 'OPSWAT',
     items: [

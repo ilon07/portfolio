@@ -1,0 +1,968 @@
+[
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000067108864",
+  "event_id": "1480000002252341248",
+  "session": "90c088a840"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000113246208",
+  "event_id": "1480000002336227328",
+  "session": "1ffcaf6da8"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000054525952",
+  "event_id": "1480000002474639360",
+  "session": "be7475f2dc"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000121634816",
+  "event_id": "1480000002663383040",
+  "session": "abd1126e46"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000079691776",
+  "event_id": "1480000002856321024",
+  "session": "d2e0571c6c"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000003145728000",
+  "session": "dfd8d50e6a"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000050331648",
+  "event_id": "1480000004232052736",
+  "session": "fd79767f63"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000054525952",
+  "event_id": "1480000004731174912",
+  "session": "fb0a29d822"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000058720256",
+  "event_id": "1480000005259657216",
+  "session": "9df5485e26"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000000000000",
+  "event_id": "1480000005444206592",
+  "session": "81a2963274"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000000000000",
+  "event_id": "1480000005909774336",
+  "session": "9f4bfefa71"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000104857600",
+  "event_id": "1480000007193231360",
+  "session": "76e5f390db"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000104857600",
+  "event_id": "1480000007319060480",
+  "session": "a74f32b176"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000088080384",
+  "event_id": "1480000007373586432",
+  "session": "df69abf960"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000071303168",
+  "event_id": "1480000007423918080",
+  "session": "6dc24d3796"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000016777216",
+  "event_id": "1480000007738490880",
+  "session": "d92745473e"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000009219080192",
+  "session": "13570810f6"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000058720256",
+  "event_id": "1480000009835642880",
+  "session": "7a227d004f"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000010510925824",
+  "session": "40cf30bb54"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000125829120",
+  "event_id": "1480000012213813248",
+  "session": "b0a0ef2f2e"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000050331648",
+  "event_id": "1480000012524191744",
+  "session": "eb0379f61f"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000004194304",
+  "event_id": "1480000014256439296",
+  "session": "32bf2f01ad"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000058720256",
+  "event_id": "1480000014344519680",
+  "session": "90cb1e31fd"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000071303168",
+  "event_id": "1480000014889779200",
+  "session": "447bb66dab"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000037748736",
+  "event_id": "1480000015128854528",
+  "session": "d8da1a643c"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000008388608",
+  "event_id": "1480000015250489344",
+  "session": "1764a59ed1"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000083886080",
+  "event_id": "1480000015321792512",
+  "session": "5382186741"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000016034824192",
+  "session": "2cdf6a650d"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000046137344",
+  "event_id": "1480000016655581184",
+  "session": "1248422907"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000075497472",
+  "event_id": "1480000016873684992",
+  "session": "5ae57c6841"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000046137344",
+  "event_id": "1480000017175674880",
+  "session": "cdabacd23f"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000033554432",
+  "event_id": "1480000017599299584",
+  "session": "f3f9834e34"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000121634816",
+  "event_id": "1480000019432210432",
+  "session": "589e85a246"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000037748736",
+  "event_id": "1480000022263365632",
+  "session": "be4c072de4"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000104857600",
+  "event_id": "1480000022955425792",
+  "session": "6b2c07a6fa"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000113246208",
+  "event_id": "1480000024888999936",
+  "session": "f6387be9b6"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000075497472",
+  "event_id": "1480000026159874048",
+  "session": "5dac8887e6"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000029360128",
+  "event_id": "1480000027242004480",
+  "session": "9c382b46eb"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000062914560",
+  "event_id": "1480000027376222208",
+  "session": "57e869c16a"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000100663296",
+  "event_id": "1480000028655484928",
+  "session": "b4851aeea9"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000109051904",
+  "event_id": "1480000029267853312",
+  "session": "8cbed4ad22"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000054525952",
+  "event_id": "1480000029410459648",
+  "session": "0ca8839e2c"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000029360128",
+  "event_id": "1480000030047993856",
+  "session": "460be29ccf"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000058720256",
+  "event_id": "1480000031398559744",
+  "session": "0371be441d"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000083886080",
+  "event_id": "1480000031843155968",
+  "session": "ef64c61cf6"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000104857600",
+  "event_id": "1480000031868321792",
+  "session": "9176c7ef5a"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000008388608",
+  "event_id": "1480000032531021824",
+  "session": "14b47b4e10"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000130023424",
+  "event_id": "1480000032661045248",
+  "session": "979cde1a5f"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000121634816",
+  "event_id": "1480000033227276288",
+  "session": "9d840a50f3"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000004194304",
+  "event_id": "1480000033990639616",
+  "session": "719113018e"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000008388608",
+  "event_id": "1480000034548482048",
+  "session": "438a52697e"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000109051904",
+  "event_id": "1480000034653339648",
+  "session": "39d9f01c41"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000012582912",
+  "event_id": "1480000034678505472",
+  "session": "46c41c2219"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000092274688",
+  "event_id": "1480000034691088384",
+  "session": "6188b0ce24"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000000000000",
+  "event_id": "1480000034762391552",
+  "session": "12751a8fb5"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000029360128",
+  "event_id": "1480000035295068160",
+  "session": "da42eecb4d"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000100663296",
+  "event_id": "1480000035739664384",
+  "session": "276a451f50"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000100663296",
+  "event_id": "1480000035840327680",
+  "session": "c57490444c"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000104857600",
+  "event_id": "1480000036045848576",
+  "session": "f797c7b676"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000109051904",
+  "event_id": "1480000037136367616",
+  "session": "3003e2a01d"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000096468992",
+  "event_id": "1480000037383831552",
+  "session": "b43232c304"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000029360128",
+  "event_id": "1480000037748736000",
+  "session": "06bf4e446b"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000121634816",
+  "event_id": "1480000037891342336",
+  "session": "86a204d9df"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000071303168",
+  "event_id": "1480000038533070848",
+  "session": "44c1b5f97d"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000083886080",
+  "event_id": "1480000038591791104",
+  "session": "965147aedf"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000109051904",
+  "event_id": "1480000039757807616",
+  "session": "b08d739cab"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000062914560",
+  "event_id": "1480000040181432320",
+  "session": "5b355eb0f5"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000104857600",
+  "event_id": "1480000040206598144",
+  "session": "15bdf1dc5b"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000109051904",
+  "event_id": "1480000040319844352",
+  "session": "8de2d72756"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000075497472",
+  "event_id": "1480000040357593088",
+  "session": "fb90caaf7b"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000079691776",
+  "event_id": "1480000041758490624",
+  "session": "65c443c8e4"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000033554432",
+  "event_id": "1480000041884319744",
+  "session": "777161930d"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000029360128",
+  "event_id": "1480000041905291264",
+  "session": "138c56c1f7"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000008388608",
+  "event_id": "1480000042043703296",
+  "session": "be0e2e5677"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000088080384",
+  "event_id": "1480000043184553984",
+  "session": "0a07178fb7"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000050331648",
+  "event_id": "1480000043851448320",
+  "session": "a3dd54234e"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000045076185088",
+  "session": "e962d81e7a"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000037748736",
+  "event_id": "1480000045680164864",
+  "session": "9c5a889036"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000012582912",
+  "event_id": "1480000045684359168",
+  "session": "01b12dfdfe"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000020971520",
+  "event_id": "1480000045759856640",
+  "session": "240d152672"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000054525952",
+  "event_id": "1480000045852131328",
+  "session": "96d4574075"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000096468992",
+  "event_id": "1480000046091206656",
+  "session": "f3e7e5e47d"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000037748736",
+  "event_id": "1480000046804238336",
+  "session": "4b2147c9ac"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000092274688",
+  "event_id": "1480000046825209856",
+  "session": "305ab32cc9"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000046900707328",
+  "session": "12977cf112"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000050331648",
+  "event_id": "1480000047890563072",
+  "session": "309af8ed59"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000121634816",
+  "event_id": "1480000049048190976",
+  "session": "bd29d6d296"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000050331648",
+  "event_id": "1480000050826575872",
+  "session": "ae8901a36f"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000125829120",
+  "event_id": "1480000052101644288",
+  "session": "7a0685fd80"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000079691776",
+  "event_id": "1480000052609155072",
+  "session": "bcd4efa83c"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000041943040",
+  "event_id": "1480000053213134848",
+  "session": "84ba9f652a"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000000000000",
+  "event_id": "1480000054039412736",
+  "session": "1bb73d3fc4"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000000000000",
+  "event_id": "1480000054207184896",
+  "session": "71d4ec3e96"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000083886080",
+  "event_id": "1480000054366568448",
+  "session": "f01facd181"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000041943040",
+  "event_id": "1480000054806970368",
+  "session": "1db6ede976"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000004194304",
+  "event_id": "1480000056417583104",
+  "session": "25a257c545"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000062914560",
+  "event_id": "1480000056505663488",
+  "session": "d4565683a4"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000056509857792",
+  "session": "87da9ff244"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000092274688",
+  "event_id": "1480000056585355264",
+  "session": "ab6abb256f"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000020971520",
+  "event_id": "1480000057520685056",
+  "session": "ce98bdbf1d"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000088080384",
+  "event_id": "1480000060603498496",
+  "session": "d800d36334"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000075497472",
+  "event_id": "1480000060737716224",
+  "session": "cd557ccda8"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000113246208",
+  "event_id": "1480000061253615616",
+  "session": "e0e891fd84"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000125829120",
+  "event_id": "1480000061698211840",
+  "session": "e6a4bf9604"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000062914560",
+  "event_id": "1480000061920509952",
+  "session": "0a5597a9ff"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000079691776",
+  "event_id": "1480000061975035904",
+  "session": "e548c12574"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000125829120",
+  "event_id": "1480000062029561856",
+  "session": "bb52b07509"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000067108864",
+  "event_id": "1480000062088282112",
+  "session": "acb5cedef2"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000092274688",
+  "event_id": "1480000062973280256",
+  "session": "d948dd0c39"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000033554432",
+  "event_id": "1480000063363350528",
+  "session": "ec2798dd45"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000092274688",
+  "event_id": "1480000063707283456",
+  "session": "1d5746628f"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000050331648",
+  "event_id": "1480000064625836032",
+  "session": "42c1502575"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000020971520",
+  "event_id": "1480000064638418944",
+  "session": "b354ec5ee3"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000033554432",
+  "event_id": "1480000064827162624",
+  "session": "9b85fced81"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000100663296",
+  "event_id": "1480000065850572800",
+  "session": "ea9e19cb1b"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000004194304",
+  "event_id": "1480000066597158912",
+  "session": "cf833e029c"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000066760736768",
+  "session": "5c3d278439"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000041943040",
+  "event_id": "1480000066785902592",
+  "session": "c3d05e5c26"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000050331648",
+  "event_id": "1480000067184361472",
+  "session": "19e99bcccd"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000033554432",
+  "event_id": "1480000067268247552",
+  "session": "ce37c69552"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000058720256",
+  "event_id": "1480000067347939328",
+  "session": "e5a906d132"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000083886080",
+  "event_id": "1480000067385688064",
+  "session": "83e803a394"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000113246208",
+  "event_id": "1480000067620569088",
+  "session": "a6ed1b096b"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000109051904",
+  "event_id": "1480000067851255808",
+  "session": "62edc24721"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000100663296",
+  "event_id": "1480000068614619136",
+  "session": "c14b2ac229"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000050331648",
+  "event_id": "1480000068656562176",
+  "session": "6e82e30037"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000058720256",
+  "event_id": "1480000069705138176",
+  "session": "d41482307d"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000121634816",
+  "event_id": "1480000070279757824",
+  "session": "60590bd72e"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000016777216",
+  "event_id": "1480000070325895168",
+  "session": "ef6a50f380"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000012582912",
+  "event_id": "1480000070388809728",
+  "session": "3bfc0675ca"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000083886080",
+  "event_id": "1480000070850183168",
+  "session": "09b39939ea"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000071273807872",
+  "session": "bfecd436d4"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000062914560",
+  "event_id": "1480000071810678784",
+  "session": "8619263426"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000004194304",
+  "event_id": "1480000073698115584",
+  "session": "cf2a3b93c5"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000041943040",
+  "event_id": "1480000074704748544",
+  "session": "56b81cfd54"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000050331648",
+  "event_id": "1480000074876715008",
+  "session": "71040a1f18"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000016777216",
+  "event_id": "1480000075027709952",
+  "session": "f6bbaad5fc"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000054525952",
+  "event_id": "1480000076512493568",
+  "session": "7d721bdbf1"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000050331648",
+  "event_id": "1480000076835454976",
+  "session": "74af2b8802"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000054525952",
+  "event_id": "1480000077523320832",
+  "session": "3425cb58af"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000096468992",
+  "event_id": "1480000077774979072",
+  "session": "f8d563c349"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000077900808192",
+  "session": "7c8b82b298"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000079691776",
+  "event_id": "1480000078265712640",
+  "session": "565e39cccd"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000078500593664",
+  "session": "9f603ace11"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000104857600",
+  "event_id": "1480000078731280384",
+  "session": "38341d4604"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000008388608",
+  "event_id": "1480000078894858240",
+  "session": "45d12b9322"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000079054241792",
+  "session": "bcfe61ae34"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000067108864",
+  "event_id": "1480000079196848128",
+  "session": "684fd62c7c"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000117440512",
+  "event_id": "1480000079331065856",
+  "session": "2ae028e720"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000037748736",
+  "event_id": "1480000079976988672",
+  "session": "3cfd0c574f"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000100663296",
+  "event_id": "1480000080018931712",
+  "session": "765603d722"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000109051904",
+  "event_id": "1480000080677437440",
+  "session": "327d152049"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000058720256",
+  "event_id": "1480000081319165952",
+  "session": "4cdcfcb196"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000025165824",
+  "event_id": "1480000082153832448",
+  "session": "8124eb61e3"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000121634816",
+  "event_id": "1480000082808143872",
+  "session": "7200b6a199"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000088080384",
+  "event_id": "1480000084758495232",
+  "session": "efc470360d"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000125829120",
+  "event_id": "1480000084792049664",
+  "session": "0a5e5d3bb6"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000100663296",
+  "event_id": "1480000084905295872",
+  "session": "0b1d40445c"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000025165824",
+  "event_id": "1480000085026930688",
+  "session": "dd191b41f4"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000016777216",
+  "event_id": "1480000085047902208",
+  "session": "7e524bcb8e"
+ },
+ {
+  "event": "VOICE_DISCONNECT",
+  "user_id": "1480000000079691776",
+  "event_id": "1480000127846580224",
+  "session": "ac9138ff02"
+ }
+]
